@@ -1,0 +1,22 @@
+{
+  "name": "jenkins-docker-app",
+  "version": "1.0.0",
+  "description": "Simple Node.js app for Jenkins Docker deployment",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "jest --coverage",
+    "dev": "nodemon app.js"
+  },
+  "keywords": ["jenkins", "docker", "nodejs"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.5.0",
+    "supertest": "^6.3.3",
+    "nodemon": "^2.0.22"
+  }
+}
